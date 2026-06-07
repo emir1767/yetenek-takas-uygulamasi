@@ -1,0 +1,28 @@
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\appsettings.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\YETENEK UYGULAMASI.staticwebassets.endpoints.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\YETENEK UYGULAMASI.exe
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\YETENEK UYGULAMASI.deps.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\YETENEK UYGULAMASI.runtimeconfig.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\YETENEK UYGULAMASI.dll
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\bin\Debug\net10.0\YETENEK UYGULAMASI.pdb
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.AssemblyInfoInputs.cache
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.AssemblyInfo.cs
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.csproj.CoreCompileInputs.cache
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\scopedcss\bundle\YETENEK UYGULAMASI.styles.css
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.dll
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\refint\YETENEK UYGULAMASI.dll
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.pdb
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\YETENEK UYGULAMASI.genruntimeconfig.cache
+C:\Users\emirb\OneDrive\Desktop\YETENEK UYGULAMASI\obj\Debug\net10.0\ref\YETENEK UYGULAMASI.dll
